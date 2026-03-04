@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #7C3AED;
+  --secondary: #EC4899;
+  --primary-rgb: 124, 58, 237;
+  --secondary-rgb: 236, 72, 153;
+  --font-sans: 'Space Grotesk', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    @apply bg-gradient-to-r from-[#7C3AED] to-[#EC4899];
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent gradient-primary;
+  }
+}
